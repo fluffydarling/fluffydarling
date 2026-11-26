@@ -1,17 +1,12 @@
 
 
-  ૮ ˙Ⱉ˙ ა rawr !
+ 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=fluffydarling&color=F9D8DF&label=fuzzball" alt="fuzzball" />
 </p>
 
 
 
-<p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31yzkni2hlnfibranxyxyehlm6ve&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31yzkni2hlnfibranxyxyehlm6ve&cover_image=true&theme=novatorem&show_offline=true&background_color=ffffff&interchange=true&profanity=false&hide_remaster=false&bar_color=ffc7d8&bar_color_cover=false" alt="spotify-github-profile" />
-  </a>
-</p>
 
 
 
@@ -49,3 +44,8 @@
 </p>
 </div>
 
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31yzkni2hlnfibranxyxyehlm6ve&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31yzkni2hlnfibranxyxyehlm6ve&cover_image=true&theme=novatorem&show_offline=true&background_color=ffffff&interchange=true&profanity=false&hide_remaster=false&bar_color=ffc7d8&bar_color_cover=false" alt="spotify-github-profile" />
+  </a>
+</p>
