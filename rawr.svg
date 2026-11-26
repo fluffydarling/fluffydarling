@@ -1,0 +1,20 @@
+<svg xmlns="http://w3.org" width="400" height="45" viewBox="0 0 400 45">
+  <style>
+    .t {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 20px;
+      fill: #F9D8DF;
+    }
+    .b {
+      animation: typing 3.5s steps(14, end) infinite;
+    }
+    @keyframes typing {
+      0% { width: 0px; }
+      55%, 85% { width: 195px; }
+      100% { width: 0px; }
+    }
+  </style>
+  <svg x="102" y="0" height="45" class="b">
+    <text x="0" y="28" class="t">૮ ˙Ⱉ˙ ა rawr !</text>
+  </svg>
+</svg>
