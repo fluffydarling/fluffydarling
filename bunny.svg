@@ -1,0 +1,40 @@
+<svg xmlns="http://w3.org" width="600" height="210" viewBox="0 0 600 210">
+  <style>
+    text {
+      font-family: 'Courier New', Consolas, monospace;
+      font-size: 13px;
+      white-space: pre;
+    }
+    .wing { fill: #E6EDF3; }
+    .bunny { fill: #F9D8DF; }
+  </style>
+
+  <!-- Cánh trái -->
+  <text x="25" y="55" class="wing">⠀⠰⠎⠉⢶⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+  <text x="25" y="71" class="wing">⠀⢸⠀⠒⢌⠣⢤⡀⡀⠀⠀⠀⠀⠀</text>
+  <text x="25" y="87" class="wing">⠀⠀⠙⡦⢀⢕⣄⣀⣉⣉⡓⠰⢄⡀</text>
+  <text x="25" y="103" class="wing">⠀⠀⢺⠀⠶⠰⠡⠟⢇⣼⣷⣆⡄⢳</text>
+  <text x="25" y="119" class="wing">⠀⠀⠈⠉⠚⡷⠀⠀⢼⡟⠌⠅⡎⢸</text>
+  <text x="25" y="135" class="wing">⠀⠀⠀⠀⠀⠙⠴⠴⠚⠧⣠⢤⡴⠋</text>
+
+  <!-- Chú thỏ màu #F9D8DF ở giữa -->
+  <text x="200" y="23" class="bunny">⠀⠀⢀⡴⢲⡄⠀⠀⠀⢀⣀⠀⠀⠀⠀⠀⠀⠀</text>
+  <text x="200" y="39" class="bunny">⠀⢀⡞⠀⠀⡇⠀⢀⡴⠋⠁⢸⠀⠀⠀⠀⠀⠀</text>
+  <text x="200" y="55" class="bunny">⠀⣸⠁⠀⠀⡇⣠⠟⠀⠀⠀⣼⣠⣤⣤⣀⠀⠀</text>
+  <text x="200" y="71" class="bunny">⠀⣿⠀⢠⢤⡿⠃⣀⠀⢀⡞⠉⠁⠀⠀⠈⠙⠶⡄</text>
+  <text x="200" y="87" class="bunny">⠀⣻⣰⡏⣼⢁⡴⠋⣰⠋⠀⠀⠀⠀⠀⠀⠀⠀⠹⡄⣀⡀</text>
+  <text x="200" y="103" class="bunny">⢀⡾⠋⠉⠁⠀⠙⠁⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⡈⢷</text>
+  <text x="200" y="119" class="bunny">⣼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠄⠀⠀⠀⠀⠀⠀⢀⣧⡾⠁</text>
+  <text x="200" y="135" class="bunny">⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠄⠀⠀⠀⠀⠀⠀⣾⠃</text>
+  <text x="200" y="151" class="bunny">⣹⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠁⠀⠀⡀⠀⠀⢰⡾⠋</text>
+  <text x="200" y="167" class="bunny">⢻⡇⣀⡀⠀⠺⣿⠇⠀⣀⣤⣄⣀⣠⣬⣥⣤⠾⠛⠁</text>
+  <text x="200" y="183" class="bunny">⠀⠉⠛⠓⠂⠤⠤⠖⠊⠉⠉⠉⠉⠁⠀⠀⠀⠀</text>
+
+  <!-- Cánh phải -->
+  <text x="415" y="55" class="wing">⠀⠀⠀⠀⠀⠀⠀⠀⢰⠊⠙⡆⠀</text>
+  <text x="415" y="71" class="wing">⠀⠀⠀⠀⢀⡀⣠⠾⠁⠞⠀⡏</text>
+  <text x="415" y="87" class="wing">⣀⠶⠒⢉⠁⢉⠀⡀⠀⢴⡏</text>
+  <text x="415" y="103" class="wing">⡶⠁⣠⣶⣮⣅⢥⠁⠁⠠⠄⡿</text>
+  <text x="415" y="119" class="wing">⠉⡪⡃⠙⣿⠔⠅⢼⠓⠙⠁</text>
+  <text x="415" y="135" class="wing">⠘⠇⢬⡬⠼⠓⠶⠶⠊⠀⠀</text>
+</svg>
