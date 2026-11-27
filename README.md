@@ -5,6 +5,11 @@
   <img src="https://komarev.com/ghpvc/?username=fluffydarling&color=F9D8DF&label=fuzzball" alt="fuzzball" />
 </p>
 
+<p align="center">
+  <img width="500" height="278" src="./anh.gif.gif" />
+</p>
+
+
 
 
 
