@@ -5,9 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=fluffydarling&color=F9D8DF&label=fuzzball" alt="fuzzball" />
 </p>
 
-<p align="center">
-  <img width="500" height="278" src="./anh.gif.gif" />
-</p>
+
 
 
 
@@ -19,7 +17,9 @@
   <img width="358" height="124" alt="545395431-3a44e806-99e2-4265-9dfd-46466905a601-removebg-preview" src="https://github.com/user-attachments/assets/a90ff5d0-a237-402f-a9a6-5b36f889fe74" />
 </p>
 
-
+<p align="center">
+  <img width="500" height="278" src="./anh.gif.gif" />
+</p>
 
 
 <div align="center">
